@@ -1,0 +1,6 @@
+{
+  "name": "Village Connect",
+  "description": "A comprehensive directory for village information, allowing users to search and manage profiles by name, village, taluka, and district.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
